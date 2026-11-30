@@ -9,6 +9,21 @@
 
 ### Build
 
+* Bump github/codeql-action from 4.39.4 to 4.39.5. [dependabot[bot]]
+
+  Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.39.4 to 4.39.5.
+  - [Release notes](https://github.com/github/codeql-action/releases)
+  - [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)
+  - [Commits](https://github.com/github/codeql-action/compare/v4.39.4...v4.39.5)
+
+  ---
+  updated-dependencies:
+  - dependency-name: github/codeql-action
+    dependency-version: 4.39.5
+    dependency-type: direct:production
+    update-type: version-update:semver-patch
+  ...
+
 * Bump github/codeql-action from 4.39.3 to 4.39.4. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.39.3 to 4.39.4.
