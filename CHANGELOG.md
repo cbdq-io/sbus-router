@@ -9,6 +9,18 @@
 
 ### Build
 
+* Bump ghcr.io/devcontainers/features/python. [dependabot[bot]]
+
+  Bumps ghcr.io/devcontainers/features/python from 1.8.1 to 1.8.2.
+
+  ---
+  updated-dependencies:
+  - dependency-name: ghcr.io/devcontainers/features/python
+    dependency-version: 1.8.2
+    dependency-type: direct:production
+    update-type: version-update:semver-patch
+  ...
+
 * Bump github/codeql-action from 4.39.4 to 4.39.5. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.39.4 to 4.39.5.
