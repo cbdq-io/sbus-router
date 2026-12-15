@@ -9,6 +9,21 @@
 
 ### Build
 
+* Bump github/codeql-action from 4.39.5 to 4.39.6. [dependabot[bot]]
+
+  Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.39.5 to 4.39.6.
+  - [Release notes](https://github.com/github/codeql-action/releases)
+  - [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)
+  - [Commits](https://github.com/github/codeql-action/compare/v4.39.5...v4.39.6)
+
+  ---
+  updated-dependencies:
+  - dependency-name: github/codeql-action
+    dependency-version: 4.39.6
+    dependency-type: direct:production
+    update-type: version-update:semver-patch
+  ...
+
 * Bump ghcr.io/devcontainers/features/python. [dependabot[bot]]
 
   Bumps ghcr.io/devcontainers/features/python from 1.8.1 to 1.8.2.
